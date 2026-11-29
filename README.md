@@ -2,7 +2,7 @@
 
 Michał Ciesielski'nin **Bipolar Attractors** çalışmasının Türkçe uyarlaması. Bipolar bozukluğu dinamik bir enerji manzarası olarak gösterir: duygudurum mani, ötimi ve depresyon arasında yuvarlanan bir toptur; her ilaç araziyi yeniden biçimlendirir.
 
-- **Yayın:** https://miracbarisusta.com/bipolar-manzarasi/
+- **Yayın:** https://hypothermia15.github.io/bipolar/
 - **Özgün çalışma:** https://github.com/ciessielski/bipolar (MIT) · canlı sürüm: https://bipolar.kisielos.com
 - **Uyarlayan:** Doç. Dr. Miraç Barış Usta (2026). Yapılan değişiklikler: [UYARLAMA.md](UYARLAMA.md)
 
