@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/bipolar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Bipolar Duygudurum Manzarası
 
 Michał Ciesielski'nin **Bipolar Attractors** çalışmasının Türkçe uyarlaması. Bipolar bozukluğu dinamik bir enerji manzarası olarak gösterir: duygudurum mani, ötimi ve depresyon arasında yuvarlanan bir toptur; her ilaç araziyi yeniden biçimlendirir.
