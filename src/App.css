@@ -314,14 +314,16 @@ canvas { width: 100%; height: auto !important; background: #0a0b18; display: blo
 .adapter-note-item a:hover { color: #d8f8fc; text-decoration: underline; }
 
 /* Turkish adaptation — phone layout: title and landscape first, then the drug strip, then the explanation */
+html, body { overflow-x: clip; }
 @media (max-width: 900px) {
-  .app-container { width: 100% !important; }
+  .app-container { width: 100% !important; max-width: 100%; overflow-x: clip; }
   .content-area, .main-visuals { display: contents; }
   .app-header { order: 1; margin: 0; padding: 14px 16px 12px; }
   .canvas-wrapper { order: 2; padding: 0 12px; }
   .sidebar { order: 3;
-    border-top: 1px solid rgba(255,255,255,0.06); margin-top: 10px; padding: 10px 12px; scroll-snap-type: x proximity; }
-  .info-wrapper { order: 4; padding: 12px 12px 0; }
+    border-top: 1px solid rgba(255,255,255,0.06); margin-top: 10px; padding: 10px 12px; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .sidebar::-webkit-scrollbar { display: none; }
+  .info-wrapper { order: 4; padding: 12px 12px 0; max-width: 100%; }
   .app-footer { order: 5; margin: 18px 12px 0; padding-bottom: 20px; }
   .modifier-category { scroll-snap-align: start; }
   .modifier-items button { min-height: 40px; }
@@ -334,7 +336,8 @@ canvas { width: 100%; height: auto !important; background: #0a0b18; display: blo
   .main-subtitle { font-size: 11px; letter-spacing: 1.2px; line-height: 1.45; }
   .lang-item { font-size: 12px; padding: 8px 11px; }
   .github-link { padding: 8px; }
-  .sidebar, .info-wrapper { zoom: 1.14; }
+  .sidebar { font-size: 14px; }
+  .info-wrapper { font-size: 14.5px; line-height: 1.55; }
   .footer-disclaimer { font-size: 13.5px; }
   .footer-credit { font-size: 12.5px; }
 }
