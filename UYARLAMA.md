@@ -46,3 +46,7 @@ Eğitim amaçlı bir görselleştirmedir, tıbbi bir araç değildir. Parametrel
 ## Yayın
 
 `main` dalı kaynak kodu, `yayin` dalı `npm run build` çıktısını (statik dosyalar) içerir. miracbarisusta.com `yayin` dalını `/bipolar-manzarasi/` altında yayımlar.
+
+## 7 Aralık 2026 Güncellemesi
+
+- Akademik kaynak gösterimi için `CITATION.cff` ve `#root` `role="main"` erişilebilirlik bölgesi eklendi.
