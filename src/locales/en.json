@@ -111,6 +111,16 @@
       "mechanism": "Mechanism of Action",
       "bindingProfile": "Binding Profile",
       "viewOnChembl": "View on ChEMBL"
-    }
+    },
+    "guidesLink": "← Guides",
+    "guidesTitle": "Back to all interactive guides",
+    "fontToggleTitle": "Toggle reading font size",
+    "compassAria": "Model overview and limits",
+    "whatLabel": "What is this?",
+    "whatBody": "Interactive dynamical systems simulation of mania, euthymia, and depression attractors.",
+    "whoLabel": "Who is it for?",
+    "whoBody": "Psychiatry & CAMHS clinicians, residents, medical students, and neuroscience learners.",
+    "howLabel": "How to use & limits",
+    "howBody": "Toggle medications/triggers, apply stressors, and explore cases. Educational model; not for diagnosis or prescribing."
   }
 }

@@ -50,3 +50,4 @@ Eğitim amaçlı bir görselleştirmedir, tıbbi bir araç değildir. Parametrel
 ## 7 Aralık 2026 Güncellemesi
 
 - Akademik kaynak gösterimi için `CITATION.cff` ve `#root` `role="main"` erişilebilirlik bölgesi eklendi.
+- Üst başlığa ekosistem gezinmesi (`← Rehberler`), `Aa` yazı boyutu anahtarı, ilk ekranda *"Bu ne · Kimin için · Nasıl kullanılır ve sınırlar"* yönlendirme şeridi ve mobil `≥ 42px` dokunma alanı iyileştirmesi eklendi (model katsayıları ve özgün metin değişmedi).

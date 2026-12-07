@@ -117,7 +117,17 @@
     "adaptation": "Türkçe uyarlama: Doç. Dr. Miraç Barış Usta (2026)",
     "originalLink": "Özgün çalışma",
     "sourceLink": "Kaynak kod",
-    "adapterNote": "Uyarlayanın notu"
+    "adapterNote": "Uyarlayanın notu",
+    "guidesLink": "← Rehberler",
+    "guidesTitle": "Tüm etkileşimli rehberlere dön",
+    "fontToggleTitle": "Okuma yazı boyutunu büyüt / küçült",
+    "compassAria": "Model özeti ve sınırlar",
+    "whatLabel": "Bu ne?",
+    "whatBody": "Mani, ötimi ve depresyon çekicilerini (atraktör) gösteren dinamik sistem simülasyonu.",
+    "whoLabel": "Kimin için?",
+    "whoBody": "Psikiyatri ve ÇRS uzmanları, asistanlar, tıp öğrencileri ve sinirbilim meraklıları.",
+    "howLabel": "Nasıl kullanılır ve sınırlar",
+    "howBody": "Soldan ilaç/tetikleyici açın, stresör uygulayın ve olgu deneylerini inceleyin. Eğitim modelidir; tanı veya reçete aracı değildir."
   },
   "pharmAction": {
     "Antagonist": "Antagonist",

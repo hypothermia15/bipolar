@@ -18,6 +18,15 @@ export default function App() {
   } = useSimulation();
 
   const [stressorScale, setStressorScale] = React.useState(1);
+  const [largeFont, setLargeFont] = React.useState(() => {
+    try { return localStorage.getItem("bipolar:fs") === "lg"; } catch (e) { return false; }
+  });
+
+  React.useEffect(() => {
+    if (largeFont) document.documentElement.setAttribute("data-fs", "lg");
+    else document.documentElement.removeAttribute("data-fs");
+    try { localStorage.setItem("bipolar:fs", largeFont ? "lg" : "md"); } catch (e) {}
+  }, [largeFont]);
 
   const switchLanguage = (lang) => {
     i18n.changeLanguage(lang);
@@ -38,10 +47,36 @@ export default function App() {
       <main className="content-area">
         <header className="app-header">
           <div className="header-title">
-            <h2 className="main-title">{t("title")}</h2>
+            <h1 className="main-title">{t("title")}</h1>
             <p className="main-subtitle">{t("subtitle")}</p>
+            <div className="ilk-pusula" aria-label={t("ui.compassAria", { defaultValue: "Model overview" })}>
+              <div className="pusula-kart">
+                <b>{t("ui.whatLabel", { defaultValue: "What is this?" })}</b>
+                {t("ui.whatBody", { defaultValue: "Interactive dynamical systems model of mania, euthymia, and depression attractors." })}
+              </div>
+              <div className="pusula-kart">
+                <b>{t("ui.whoLabel", { defaultValue: "Who is it for?" })}</b>
+                {t("ui.whoBody", { defaultValue: "Psychiatry & CAMHS residents, medical students, and neuroscience learners." })}
+              </div>
+              <div className="pusula-kart">
+                <b>{t("ui.howLabel", { defaultValue: "How to use & limits" })}</b>
+                {t("ui.howBody", { defaultValue: "Toggle medications/triggers, apply stressors, and explore cases. Educational model; not for diagnosis or prescribing." })}
+              </div>
+            </div>
           </div>
           <div className="header-controls">
+            <a href="https://github.com/hypothermia15#rehberler" className="rehberler-link" title={t("ui.guidesTitle", { defaultValue: "Back to all guides" })}>
+              {t("ui.guidesLink", { defaultValue: "← Rehberler" })}
+            </a>
+            <button
+              type="button"
+              className={`fs-btn ${largeFont ? "active" : ""}`}
+              aria-pressed={largeFont}
+              onClick={() => setLargeFont((v) => !v)}
+              title={t("ui.fontToggleTitle", { defaultValue: "Toggle reading font size" })}
+            >
+              {largeFont ? "Aa+" : "Aa"}
+            </button>
             <div className="lang-picker">
               {SUPPORTED_LANGS.map((l) => (
                 <button
