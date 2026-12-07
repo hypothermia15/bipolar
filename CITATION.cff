@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Bipolar Duygudurum Manzarası (Bipolar Attractors — Türkçe Klinik Eğitim Uyarlaması)"
+message: "Bu eğitim kaynağını ders, seminer veya akademik çalışmalarda kullanırsanız lütfen özgün eseri ve Türkçe uyarlamayı aşağıdaki bilgilerle kaynak gösteriniz."
+type: software
+authors:
+  - given-names: "Miraç Barış"
+    family-names: "Usta"
+    orcid: "https://orcid.org/0000-0002-1573-3165"
+    affiliation: "Ondokuz Mayıs Üniversitesi Tıp Fakültesi, Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları Anabilim Dalı"
+  - given-names: "Michał"
+    family-names: "Ciesielski"
+repository-code: "https://github.com/hypothermia15/bipolar"
+url: "https://hypothermia15.github.io/bipolar/"
+license: MIT
+version: "2.0.0"
+date-released: "2026-12-07"
+keywords:
+  - bipolar-disorder
+  - dynamical-systems
+  - psychopharmacology
+  - medical-education
+  - psychiatry
