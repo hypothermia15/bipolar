@@ -47,21 +47,35 @@ export default function App() {
       <main className="content-area">
         <header className="app-header">
           <div className="header-title">
-            <h1 className="main-title">{t("title")}</h1>
-            <p className="main-subtitle">{t("subtitle")}</p>
-            <div className="ilk-pusula" aria-label={t("ui.compassAria", { defaultValue: "Model overview" })}>
-              <div className="pusula-kart">
-                <b>{t("ui.whatLabel", { defaultValue: "What is this?" })}</b>
-                {t("ui.whatBody", { defaultValue: "Interactive dynamical systems model of mania, euthymia, and depression attractors." })}
+            <div className="header-hero-row">
+              <div className="header-hero-copy">
+                <h1 className="main-title">{t("title")}</h1>
+                <p className="main-subtitle">{t("subtitle")}</p>
+                <div className="ilk-pusula" aria-label={t("ui.compassAria", { defaultValue: "Model overview" })}>
+                  <div className="pusula-kart">
+                    <b>{t("ui.whatLabel", { defaultValue: "What is this?" })}</b>
+                    {t("ui.whatBody", { defaultValue: "Interactive dynamical systems model of mania, euthymia, and depression attractors." })}
+                  </div>
+                  <div className="pusula-kart">
+                    <b>{t("ui.whoLabel", { defaultValue: "Who is it for?" })}</b>
+                    {t("ui.whoBody", { defaultValue: "Psychiatry & CAMHS residents, medical students, and neuroscience learners." })}
+                  </div>
+                  <div className="pusula-kart">
+                    <b>{t("ui.howLabel", { defaultValue: "How to use & limits" })}</b>
+                    {t("ui.howBody", { defaultValue: "Toggle medications/triggers, apply stressors, and explore cases. Educational model; not for diagnosis or prescribing." })}
+                  </div>
+                </div>
               </div>
-              <div className="pusula-kart">
-                <b>{t("ui.whoLabel", { defaultValue: "Who is it for?" })}</b>
-                {t("ui.whoBody", { defaultValue: "Psychiatry & CAMHS residents, medical students, and neuroscience learners." })}
-              </div>
-              <div className="pusula-kart">
-                <b>{t("ui.howLabel", { defaultValue: "How to use & limits" })}</b>
-                {t("ui.howBody", { defaultValue: "Toggle medications/triggers, apply stressors, and explore cases. Educational model; not for diagnosis or prescribing." })}
-              </div>
+              <figure className="bp-kapak-levha">
+                <img
+                  src={`${import.meta.env.BASE_URL}kapak-levha.jpg`}
+                  width="1200"
+                  height="675"
+                  alt="Depresyon, ötimi ve mani enerji çukurlarını gösteren dinamik potansiyel manzarası levhası"
+                  loading="eager"
+                  decoding="async"
+                />
+              </figure>
             </div>
           </div>
           <div className="header-controls">
