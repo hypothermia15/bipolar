@@ -51,3 +51,7 @@ Eğitim amaçlı bir görselleştirmedir, tıbbi bir araç değildir. Parametrel
 
 - Akademik kaynak gösterimi için `CITATION.cff` ve `#root` `role="main"` erişilebilirlik bölgesi eklendi.
 - Üst başlığa ekosistem gezinmesi (`← Rehberler`), `Aa` yazı boyutu anahtarı, ilk ekranda *"Bu ne · Kimin için · Nasıl kullanılır ve sınırlar"* yönlendirme şeridi ve mobil `≥ 42px` dokunma alanı iyileştirmesi eklendi (model katsayıları ve özgün metin değişmedi).
+
+## 8 Aralık 2026 Görsel Güncellemesi
+
+- Üst başlık alanına (`public/kapak-levha.jpg`) ve Open Graph paylaşım kartına (`public/og-image.png`) depresyon, ötimi ve mani enerji çukurlarını simgeleyen botanik-bilimsel editoryal kapak levhası eklendi; simülasyon katsayıları ve özgün metin korunmuştur.
