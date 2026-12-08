@@ -3,6 +3,8 @@
 
 # Bipolar Duygudurum Manzarası
 
+[![Bipolar Duygudurum Manzarası](public/og-image.png)](https://hypothermia15.github.io/bipolar/)
+
 Michał Ciesielski'nin **Bipolar Attractors** çalışmasının Türkçe uyarlaması. Bipolar bozukluğu dinamik bir enerji manzarası olarak gösterir: duygudurum mani, ötimi ve depresyon arasında yuvarlanan bir toptur; her ilaç araziyi yeniden biçimlendirir.
 
 - **Yayın:** https://hypothermia15.github.io/bipolar/
