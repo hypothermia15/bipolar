@@ -1,0 +1,19 @@
+{
+  "name": "Bipolar Duygudurum Manzarası",
+  "short_name": "Bipolar Manzarası",
+  "description": "Bipolar bozukluğu, ilaçların ve yaşam etkenlerinin biçimlendirdiği dinamik bir enerji manzarası olarak gösteren etkileşimli eğitim modeli.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0b18",
+  "theme_color": "#0a0b18",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

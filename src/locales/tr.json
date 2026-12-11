@@ -127,7 +127,28 @@
     "whoLabel": "Kimin için?",
     "whoBody": "Psikiyatri ve ÇRS uzmanları, asistanlar, tıp öğrencileri ve sinirbilim meraklıları.",
     "howLabel": "Nasıl kullanılır ve sınırlar",
-    "howBody": "Soldan ilaç/tetikleyici açın, stresör uygulayın ve olgu deneylerini inceleyin. Eğitim modelidir; tanı veya reçete aracı değildir."
+    "howBody": "Soldan ilaç/tetikleyici açın, stresör uygulayın ve olgu deneylerini inceleyin. Eğitim modelidir; tanı veya reçete aracı değildir.",
+    "sidebarSearch": "Etken veya grup ara…",
+    "clearActive": "Temizle ({{count}})",
+    "presetsTitle": "Hazır Klinik Öğretim Senaryoları",
+    "presets": {
+      "ssriMono": {
+        "label": "SSRI Tek Başına",
+        "note": "Depresyondan başlar: tek başına antidepresan (SSRI) bipolar bozuklukta depresyonu hafifletirken mani çukurunu derinleştirir (Viktorin 2014; Pacchiarotti 2013)."
+      },
+      "ssriLithium": {
+        "label": "SSRI + Lityum Koruması",
+        "note": "Depresyondan başlar: lityumla birlikte kullanıldığında mani çukurundaki derinleşme belirgin biçimde baskılanır ve ötimi dengesi güçlenir."
+      },
+      "sleepLoss": {
+        "label": "Uyku Yoksunluğu",
+        "note": "Ötimiden başlar: uyku kaybı mani bariyerini düşürür; şimdi '⚡ Stresör' düğmesine basıp topun maniye kayışını izleyin (Lewis 2017; Boland 2017)."
+      },
+      "bipolarDep": {
+        "label": "Lurasidon + Lamotrijin",
+        "note": "Depresyondan başlar: bipolar depresyonda mani çukurunu derinleştirmeden depresyon havzasını sığlaştırmayı temsil eder (Loebel 2014; DelBello 2022)."
+      }
+    }
   },
   "pharmAction": {
     "Antagonist": "Antagonist",

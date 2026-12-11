@@ -121,6 +121,27 @@
     "whoLabel": "Who is it for?",
     "whoBody": "Psychiatry & CAMHS clinicians, residents, medical students, and neuroscience learners.",
     "howLabel": "How to use & limits",
-    "howBody": "Toggle medications/triggers, apply stressors, and explore cases. Educational model; not for diagnosis or prescribing."
+    "howBody": "Toggle medications/triggers, apply stressors, and explore cases. Educational model; not for diagnosis or prescribing.",
+    "sidebarSearch": "Filter agents or groups…",
+    "clearActive": "Clear ({{count}})",
+    "presetsTitle": "Quick Clinical Teaching Scenarios",
+    "presets": {
+      "ssriMono": {
+        "label": "SSRI Alone",
+        "note": "Starts in depression: unopposed SSRI monotherapy shallows depression while deepening the mania well (Viktorin 2014; Pacchiarotti 2013)."
+      },
+      "ssriLithium": {
+        "label": "SSRI + Lithium Shield",
+        "note": "Starts in depression: co-treatment with lithium dampens mania deepening and stabilizes the euthymia basin."
+      },
+      "sleepLoss": {
+        "label": "Sleep Deprivation",
+        "note": "Starts in euthymia: sleep loss deepens mania vulnerability — click '⚡ Stressor' to observe the shift (Lewis 2017; Boland 2017)."
+      },
+      "bipolarDep": {
+        "label": "Lurasidone + Lamotrigine",
+        "note": "Starts in depression: illustrates easing the depression well without deepening mania in bipolar depression (Loebel 2014; DelBello 2022)."
+      }
+    }
   }
 }

@@ -55,3 +55,17 @@ Eğitim amaçlı bir görselleştirmedir, tıbbi bir araç değildir. Parametrel
 ## 8 Aralık 2026 Görsel Güncellemesi
 
 - Üst başlık alanına (`public/kapak-levha.jpg`) ve Open Graph paylaşım kartına (`public/og-image.png`) depresyon, ötimi ve mani enerji çukurlarını simgeleyen botanik-bilimsel editoryal kapak levhası eklendi; simülasyon katsayıları ve özgün metin korunmuştur.
+
+## 11 Aralık 2026 Klinik, Okunurluk ve Çevrimdışı PWA Güncellemesi
+
+- **Özgün model korunmuştur:** Michał Ciesielski'nin 15 temel madde parametresi, fizik denklemleri ve çevrilen özgün açıklamalar değiştirilmemiştir.
+- **Okunurluk, kontrast ve erişilebilirlik:** Sağ bilgi paneli (`InfoPanel.jsx`) ve sol etken menüsündeki (`ModifierControls.jsx`) düşük opaklıklı metinler WCAG AA kontrastına yükseltildi; tüm 25 etken düğmesine `aria-pressed`, uyarı/kaynak açılır başlıklarına `aria-expanded`, sol menüye anlık etken arama kutusu ve aktif etkenleri tek tıkla temizleme düğmesi eklendi.
+- **Hazır 4 Klinik Öğretim Senaryosu (`App.jsx`, `useSimulation.js`):** Mevcut simülasyon katsayılarını değiştirmeden klasik klinik kombinasyonları tek tıkla gösteren senaryo şeridi eklendi (*SSRI Tek Başına*, *SSRI + Lityum Koruması*, *Uyku Yoksunluğu*, *Lurasidon + Lamotrijin*).
+- **Çocuk ve Ergen Bipolar Bozukluğu · YDDDB / DEHB Ayırıcı Tanı ve İzlem Modülü (`PediatricBipolarPanel.jsx`):** Yalnızca uyarlama katmanında açıkça işaretli, eğitim amaçlı ÇRS modülü eklendi; PubMed ve OpenAlex üzerinden doğrulanan birincil kaynaklar:
+  - Goldstein BI ve ark. / ISBD Pediatric Task Force (2017), *Bipolar Disord* 19(7):524–543, `doi:10.1111/bdi.12556`
+  - Leibenluft E (2020), *Bipolar Disord* 22(2):195–196, `doi:10.1111/bdi.12881`
+  - Wiggins JL ve ark. (2016), *Am J Psychiatry* 173(7):722–730, `doi:10.1176/appi.ajp.2015.15060833`
+  - Yatham LN ve ark. / CANMAT-ISBD (2018), *Bipolar Disord* 20(2):97–170, `doi:10.1111/bdi.12609`
+  - Weintraub MJ, Miklowitz DJ ve ark. (2024), *Bipolar Disord* 26(7):733–743, `doi:10.1111/bdi.13466`
+  - DelBello MP ve ark. (2022), *JAACAP* 61(2):272–283, `doi:10.1016/j.jaac.2021.03.021`
+- **Çevrimdışı PWA & Otomatik Doğrulama:** `public/manifest.webmanifest`, `public/favicon.svg`, `public/sw.js` (`bipolar-manzarasi-v1`, CSP uyumu için `src/main.jsx` içinden kayıtlı) ve `.github/workflows/ci.yml` eklendi. Hiçbir hasta/kullanıcı klinik verisi toplanmaz veya kaydedilmez (`localStorage` yalnızca `bipolar:fs` yazı boyutu ve dil tercihini tutar).

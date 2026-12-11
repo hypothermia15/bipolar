@@ -28,6 +28,25 @@ export function useSimulation() {
     setStartIndex(index);
   };
 
+  const applyPreset = useCallback((index, keys) => {
+    sim.current = createRun(index);
+    const next = {};
+    for (const k of keys) {
+      if (MODIFIERS[k]) {
+        next[k] = { on: true, conc: 0, phase: "onset", kicked: false };
+      }
+    }
+    modifiersRef.current = next;
+    setActiveModifiers({ ...next });
+    setStartIndex(index);
+    setIsPaused(false);
+  }, []);
+
+  const clearModifiers = useCallback(() => {
+    modifiersRef.current = {};
+    setActiveModifiers({});
+  }, []);
+
   const togglePause = () => {
     sim.current.lastTime = null;
     sim.current.ball.dragging = false;
@@ -176,5 +195,5 @@ export function useSimulation() {
     sim.current.physP = physP;
   }, [blendParams, isPaused]);
 
-  return { sim, activeModifiers, toggleModifier, disturb, loop, isPaused, togglePause, startIndex, reset };
+  return { sim, activeModifiers, toggleModifier, disturb, loop, isPaused, togglePause, startIndex, reset, applyPreset, clearModifiers };
 }

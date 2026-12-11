@@ -7,20 +7,49 @@ import ModifierControls from "./components/ModifierControls";
 import ClinicalInterview from "./components/ClinicalInterview";
 import SleepComparison from "./components/SleepComparison";
 import ActivationCase from "./components/ActivationCase";
+import PediatricBipolarPanel from "./components/PediatricBipolarPanel";
 import InfoPanel from "./components/InfoPanel";
 import "./App.css";
+
+const CLINICAL_PRESETS = [
+  { id: "ssriMono", startIndex: 2, keys: ["ssri"] },
+  { id: "ssriLithium", startIndex: 2, keys: ["lithium", "ssri"] },
+  { id: "sleepLoss", startIndex: 1, keys: ["sleepdeprivation"] },
+  { id: "bipolarDep", startIndex: 2, keys: ["lurasidone", "lamotrigine"] },
+];
 
 export default function App() {
   const { t, i18n } = useTranslation();
   const {
     sim, activeModifiers, toggleModifier, disturb, loop,
-    isPaused, togglePause, startIndex, reset,
+    isPaused, togglePause, startIndex, reset, applyPreset, clearModifiers,
   } = useSimulation();
 
   const [stressorScale, setStressorScale] = React.useState(1);
+  const [activePreset, setActivePreset] = React.useState(null);
   const [largeFont, setLargeFont] = React.useState(() => {
     try { return localStorage.getItem("bipolar:fs") === "lg"; } catch (e) { return false; }
   });
+
+  const handleToggleModifier = React.useCallback((key) => {
+    setActivePreset(null);
+    toggleModifier(key);
+  }, [toggleModifier]);
+
+  const handleReset = React.useCallback((idx) => {
+    setActivePreset(null);
+    reset(idx);
+  }, [reset]);
+
+  const handleClear = React.useCallback(() => {
+    setActivePreset(null);
+    clearModifiers();
+  }, [clearModifiers]);
+
+  const handlePreset = React.useCallback((preset) => {
+    setActivePreset(preset.id);
+    applyPreset(preset.startIndex, preset.keys);
+  }, [applyPreset]);
 
   React.useEffect(() => {
     if (largeFont) document.documentElement.setAttribute("data-fs", "lg");
@@ -41,7 +70,7 @@ export default function App() {
     }}>
       <aside className="sidebar">
         <div className="sidebar-wordmark">Bipolar</div>
-        <ModifierControls activeModifiers={activeModifiers} toggleModifier={toggleModifier} />
+        <ModifierControls activeModifiers={activeModifiers} toggleModifier={handleToggleModifier} clearModifiers={handleClear} />
       </aside>
 
       <main className="content-area">
@@ -121,7 +150,7 @@ export default function App() {
             <div className="simulation-controls">
               <label>
                 {t("ui.startPosition")}
-                <select value={startIndex} onChange={(event) => reset(Number(event.target.value))}>
+                <select value={startIndex} onChange={(event) => handleReset(Number(event.target.value))}>
                   <option value={0}>{t("ui.mania")}</option>
                   <option value={1}>{t("ui.euthymia")}</option>
                   <option value={2}>{t("ui.depression")}</option>
@@ -130,7 +159,7 @@ export default function App() {
               <button type="button" onClick={togglePause}>
                 {t(isPaused ? "ui.resumeSimulation" : "ui.pauseSimulation")}
               </button>
-              <button type="button" onClick={() => reset()}>{t("ui.resetSimulation")}</button>
+              <button type="button" onClick={() => handleReset()}>{t("ui.resetSimulation")}</button>
             </div>
             <div className="simulation-controls">
               <label>
@@ -145,9 +174,38 @@ export default function App() {
                 {t("ui.stressor")}
               </button>
             </div>
+            <section className="preset-strip" aria-label={t("ui.presetsTitle", { defaultValue: "Hazır Klinik Senaryolar" })}>
+              <div className="preset-head">
+                <span className="preset-label">{t("ui.presetsTitle", { defaultValue: "Hazır Klinik Öğretim Senaryoları" })}</span>
+                {activePreset && (
+                  <button type="button" className="preset-clear" onClick={() => handleReset()}>
+                    {t("ui.resetSimulation")}
+                  </button>
+                )}
+              </div>
+              <div className="preset-buttons">
+                {CLINICAL_PRESETS.map((preset) => (
+                  <button
+                    key={preset.id}
+                    type="button"
+                    className={`preset-btn ${activePreset === preset.id ? "active" : ""}`}
+                    aria-pressed={activePreset === preset.id}
+                    onClick={() => handlePreset(preset)}
+                  >
+                    {t(`ui.presets.${preset.id}.label`, { defaultValue: preset.id })}
+                  </button>
+                ))}
+              </div>
+              {activePreset && (
+                <p className="preset-note" aria-live="polite">
+                  {t(`ui.presets.${activePreset}.note`, { defaultValue: "" })}
+                </p>
+              )}
+            </section>
             <ClinicalInterview />
             <SleepComparison key={`sleep-${startIndex}-${stressorScale}`} startIndex={startIndex} scale={stressorScale} />
             <ActivationCase />
+            <PediatricBipolarPanel />
           </div>
           <div className="info-wrapper">
             <InfoPanel activeModifiers={activeModifiers} />

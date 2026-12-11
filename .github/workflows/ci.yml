@@ -1,0 +1,34 @@
+name: Derleme ve Butunluk Dogrulamasi
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      - name: Bagimliliklari kur ve Vite ile derle
+        run: |
+          npm ci
+          npm run build
+      - name: Dil JSON, PWA ve derleme ciktisini dogrula
+        run: |
+          node --check dist/sw.js
+          node -e "
+            const fs = require('fs');
+            for (const f of ['src/locales/tr.json','src/locales/en.json','src/locales/de.json','src/locales/pl.json','dist/manifest.webmanifest']) {
+              JSON.parse(fs.readFileSync(f, 'utf8'));
+            }
+            for (const f of ['dist/index.html','dist/sw.js','dist/favicon.svg','dist/manifest.webmanifest','dist/kapak-levha.jpg','dist/og-image.png']) {
+              if (!fs.existsSync(f)) throw new Error('Eksik dosya: ' + f);
+            }
+            console.log('OK: Tum dil dosyalari, Vite ciktisi ve PWA varliklari dogrulandi.');
+          "

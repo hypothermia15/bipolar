@@ -469,3 +469,186 @@ html, body { overflow-x: clip; }
 .clinical-interview button { text-align: left; white-space: normal; }
 .clinical-interview button[aria-pressed="true"] { border-color: #83bdf8; }
 .clinical-interview blockquote { margin: 12px 0 4px; padding-left: 12px; border-left: 3px solid #83bdf8; line-height: 1.55; }
+
+/* Sidebar search & clear bar */
+.sidebar-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.sidebar-search {
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 9px;
+  border-radius: 7px;
+  border: 1px solid rgba(126, 184, 247, 0.24);
+  background: rgba(255, 255, 255, 0.04);
+  color: #eaf2ff;
+  font-family: inherit;
+  font-size: 12px;
+}
+.sidebar-search::placeholder { color: rgba(196, 214, 244, 0.56); }
+.sidebar-clear-btn {
+  min-height: 34px;
+  padding: 5px 9px;
+  border-radius: 6px;
+  border: 1px solid rgba(252, 165, 165, 0.42);
+  background: rgba(239, 68, 68, 0.12);
+  color: #fecaca;
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sidebar-clear-btn:hover { background: rgba(239, 68, 68, 0.2); }
+
+/* Quick clinical teaching presets */
+.preset-strip {
+  margin-top: 14px;
+  padding: 11px 13px;
+  border-radius: 9px;
+  background: rgba(126, 184, 247, 0.06);
+  border: 1px solid rgba(126, 184, 247, 0.24);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.preset-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.preset-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #93c5fd;
+}
+.preset-clear {
+  background: none;
+  border: none;
+  color: #93c5fd;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+.preset-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.preset-btn {
+  min-height: 38px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(147, 197, 253, 0.34);
+  background: rgba(21, 26, 48, 0.9);
+  color: #e2eeff;
+  font-family: inherit;
+  font-size: 12.2px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.16s, background 0.16s;
+}
+.preset-btn:hover { border-color: #93c5fd; background: rgba(126, 184, 247, 0.16); }
+.preset-btn.active {
+  border-color: #93c5fd;
+  background: rgba(59, 130, 246, 0.28);
+  color: #ffffff;
+}
+.preset-note {
+  margin: 0;
+  font-size: 12.6px;
+  line-height: 1.52;
+  color: rgba(226, 238, 255, 0.9);
+  padding-top: 6px;
+  border-top: 1px solid rgba(126, 184, 247, 0.16);
+}
+
+/* CAMHS Pediatric Bipolar & DMDD Panel */
+.camhs-badge {
+  margin: 10px 0;
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: rgba(120, 220, 232, 0.08);
+  border-left: 3px solid rgba(120, 220, 232, 0.78);
+  color: rgba(216, 244, 250, 0.9);
+  font-size: 12.5px !important;
+  line-height: 1.5;
+}
+.camhs-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.camhs-tabs button {
+  min-height: 38px;
+  padding: 6px 11px;
+  border-radius: 7px;
+  border: 1px solid #445570;
+  background: #141a2e;
+  color: #dbeafe;
+  font-family: inherit;
+  font-size: 12.2px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.camhs-tabs button[aria-selected="true"] {
+  border-color: #83bdf8;
+  background: rgba(59, 130, 246, 0.28);
+  color: #ffffff;
+}
+.camhs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 780px) {
+  .camhs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.camhs-card {
+  padding: 11px 12px;
+  border-radius: 8px;
+  background: #13182b;
+  border: 1px solid #354560;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.camhs-card-bd { border-top: 3px solid #f59e0b; }
+.camhs-card-dmdd { border-top: 3px solid #38bdf8; }
+.camhs-card-adhd { border-top: 3px solid #a78bfa; }
+.camhs-card h4 { margin: 0 0 8px 0; font-size: 13.2px; color: #f1f5f9; }
+.camhs-card ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 6px; color: rgba(226, 236, 255, 0.88); }
+.camhs-card strong { color: #ffffff; }
+.camhs-care-list { display: flex; flex-direction: column; gap: 9px; }
+.camhs-care-item {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #13182b;
+  border: 1px solid #354560;
+}
+.camhs-care-item strong { display: block; color: #eaf2ff; font-size: 13px; margin-bottom: 4px; }
+.camhs-care-item p { margin: 0; color: rgba(222, 234, 255, 0.88); font-size: 12.8px; line-height: 1.56; }
+.camhs-refs {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12.4px;
+  line-height: 1.52;
+  color: rgba(222, 234, 255, 0.88);
+}
+@media (max-width: 900px) {
+  .sidebar-tools { flex-direction: row; align-items: center; margin-bottom: 8px; }
+  .sidebar-search { min-height: 40px; }
+  .sidebar-clear-btn { min-height: 40px; white-space: nowrap; }
+  .preset-btn, .camhs-tabs button { min-height: 42px; }
+}
