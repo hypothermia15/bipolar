@@ -14,10 +14,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
       - name: Bagimliliklari kur ve Vite ile derle
         run: |
-          npm ci
+          npm install
           npm run build
       - name: Dil JSON, PWA ve derleme ciktisini dogrula
         run: |
