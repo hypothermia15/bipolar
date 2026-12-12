@@ -7,7 +7,7 @@
 
 Michał Ciesielski'nin **Bipolar Attractors** çalışmasının Türkçe uyarlaması. Bipolar bozukluğu dinamik bir enerji manzarası olarak gösterir: duygudurum mani, ötimi ve depresyon arasında yuvarlanan bir toptur; her ilaç araziyi yeniden biçimlendirir. Türkçe uyarlamada 25 etken için anlık arama ve hazır 4 klinik öğretim senaryosu, kurgusal klinik görüşme/uyku/aktivasyon deneyleri, **Çocuk ve Ergen Bipolar Bozukluğu · YDDDB / DEHB Ayırıcı Tanı ve İzlem** (ÇRS modülü, 6 doğrulanmış DOI) ve çevrimdışı PWA desteği eklenmiştir.
 
-- **Yayın:** https://hypothermia15.github.io/bipolar/
+- **Yayın:** https://miracbarisusta.com/bipolar-manzarasi/ (GitHub Pages'te en güncel sürüm: https://hypothermia15.github.io/bipolar/)
 - **Özgün çalışma:** https://github.com/ciessielski/bipolar (MIT) · canlı sürüm: https://bipolar.kisielos.com
 - **Uyarlayan:** Doç. Dr. Miraç Barış Usta (2026). Yapılan değişiklikler: [UYARLAMA.md](UYARLAMA.md)
 
