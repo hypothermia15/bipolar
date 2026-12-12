@@ -1,9 +1,9 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/bipolar/) · **Tüm 29 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/bipolar-manzarasi](https://miracbarisusta.com/bipolar-manzarasi/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/bipolar/) · **Tüm 29 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Bipolar Duygudurum Manzarası
 
-[![Bipolar Duygudurum Manzarası](public/og-image.png)](https://hypothermia15.github.io/bipolar/)
+[![Bipolar Duygudurum Manzarası](public/og-image.png)](https://miracbarisusta.com/bipolar-manzarasi/)
 
 Michał Ciesielski'nin **Bipolar Attractors** çalışmasının Türkçe uyarlaması. Bipolar bozukluğu dinamik bir enerji manzarası olarak gösterir: duygudurum mani, ötimi ve depresyon arasında yuvarlanan bir toptur; her ilaç araziyi yeniden biçimlendirir. Türkçe uyarlamada 25 etken için anlık arama ve hazır 4 klinik öğretim senaryosu, kurgusal klinik görüşme/uyku/aktivasyon deneyleri, **Çocuk ve Ergen Bipolar Bozukluğu · YDDDB / DEHB Ayırıcı Tanı ve İzlem** (ÇRS modülü, 6 doğrulanmış DOI) ve çevrimdışı PWA desteği eklenmiştir.
 
