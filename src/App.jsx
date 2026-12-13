@@ -73,7 +73,7 @@ export default function App() {
         <ModifierControls activeModifiers={activeModifiers} toggleModifier={handleToggleModifier} clearModifiers={handleClear} />
       </aside>
 
-      <main className="content-area">
+      <main className="content-area" id="main-content" tabIndex={-1}>
         <header className="app-header">
           <div className="header-title">
             <div className="header-hero-row">
