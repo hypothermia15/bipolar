@@ -40,11 +40,11 @@ export default function ModifierControls({ activeModifiers, toggleModifier, clea
   const pillStyle = (active, color) => ({
     padding: "6px 9px", borderRadius: 6, cursor: "pointer",
     fontWeight: 600, fontSize: 12.2, transition: "background 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.25s, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1)", lineHeight: 1.25,
-    border: `1px solid ${active ? color + "aa" : "rgba(255,255,255,0.12)"}`,
-    background: active ? `${color}22` : "rgba(255,255,255,0.03)",
-    color: active ? color : "rgba(226,236,255,0.84)",
+    border: `1px solid ${active ? color + "aa" : "var(--bp-border)"}`,
+    background: active ? `${color}22` : "var(--bp-surface)",
+    color: active ? "var(--bp-ink-strong)" : "var(--bp-ink)",
     display: "flex", alignItems: "center", gap: 6,
-    width: "100%", textAlign: "left", boxShadow: active ? `0 0 12px ${color}1c` : "none"
+    width: "100%", textAlign: "left", boxShadow: active ? `0 0 10px ${color}24` : "none"
   });
 
   return (
@@ -68,18 +68,18 @@ export default function ModifierControls({ activeModifiers, toggleModifier, clea
       {sections.map((sec) => (
         <div key={sec.title} className="modifier-category">
           <div style={{
-            borderBottom: "1px solid rgba(255,255,255,0.08)",
+            borderBottom: "1px solid var(--bp-border)",
             paddingBottom: 4, fontFamily: "'Space Mono', monospace"
           }}>
             <span style={{
-              color: "rgba(218,232,255,0.82)", fontSize: 9.8, fontWeight: 700,
+              color: "var(--bp-ink-strong)", fontSize: 9.8, fontWeight: 700,
               textTransform: "uppercase", letterSpacing: 1.1, display: "block"
             }}>
               {sec.title}
             </span>
             {sec.hint && (
               <span style={{
-                color: "rgba(195,212,240,0.68)", fontSize: 10, fontWeight: 400,
+                color: "var(--bp-muted)", fontSize: 10, fontWeight: 400,
                 letterSpacing: 0.15, display: "block", marginTop: 2.5, lineHeight: 1.38
               }}>
                 {sec.hint}

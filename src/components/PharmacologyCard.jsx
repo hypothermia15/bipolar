@@ -86,11 +86,11 @@ export default function PharmacologyCard({ drugKey, modifier }) {
               </span>
               {p.mechanisms.map((m, i) => (
                 <p key={i} style={{
-                  color: "rgba(255,255,255,0.5)", fontSize: 11.5,
+                  color: "var(--bp-muted)", fontSize: 11.5,
                   margin: "2px 0", lineHeight: 1.5, paddingLeft: 8,
                 }}>
-                  <span style={{ color, opacity: 0.6, marginRight: 4 }}>›</span>
-                  <span style={{ color: "rgba(255,255,255,0.7)", fontWeight: 600 }}>{t(`pharmAction.${m.action}`, { defaultValue: m.action })}</span>
+                  <span style={{ color, opacity: 0.8, marginRight: 4 }}>›</span>
+                  <span style={{ color: "var(--bp-ink-strong)", fontWeight: 600 }}>{t(`pharmAction.${m.action}`, { defaultValue: m.action })}</span>
                   {" → "}{t(`pharmTarget.${m.target}`, { defaultValue: m.target })}
                 </p>
               ))}
@@ -111,7 +111,7 @@ export default function PharmacologyCard({ drugKey, modifier }) {
                   <div key={i} style={{ display: "flex", flexDirection: "column", gap: 1 }}>
                     <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
                       <span style={{
-                        color: "rgba(255,255,255,0.6)", fontSize: 11,
+                        color: "var(--bp-ink)", fontSize: 11,
                         fontWeight: 600, minWidth: 62, fontFamily: "'Space Mono', monospace",
                       }}>
                         {kt.target}
@@ -120,7 +120,7 @@ export default function PharmacologyCard({ drugKey, modifier }) {
                         <>
                           <div style={{
                             flex: 1, height: 5, borderRadius: 3,
-                            background: "rgba(255,255,255,0.06)", overflow: "hidden",
+                            background: "var(--bp-border)", overflow: "hidden",
                           }}>
                             <div style={{
                               height: "100%", borderRadius: 3,
@@ -130,7 +130,7 @@ export default function PharmacologyCard({ drugKey, modifier }) {
                             }} />
                           </div>
                           <span style={{
-                            color: "rgba(255,255,255,0.4)", fontSize: 10,
+                            color: "var(--bp-muted)", fontSize: 10,
                             minWidth: 48, textAlign: "right",
                             fontFamily: "'Space Mono', monospace",
                           }}>
@@ -141,7 +141,7 @@ export default function PharmacologyCard({ drugKey, modifier }) {
                     </div>
                     {kt.note && (
                       <span style={{
-                        color: "rgba(255,255,255,0.3)", fontSize: 10,
+                        color: "var(--bp-muted)", fontSize: 10,
                         paddingLeft: 68, lineHeight: 1.3,
                       }}>
                         {t(`modifiers.${drugKey}.ktNotes.${i}`, { defaultValue: kt.note })}
@@ -182,7 +182,7 @@ function MetaRow({ label, value, color }) {
       <span style={{ color: `${color}88`, fontSize: 10, fontWeight: 600, minWidth: 52 }}>
         {label}
       </span>
-      <span style={{ color: "rgba(255,255,255,0.55)", fontSize: 11.5 }}>
+      <span style={{ color: "var(--bp-ink)", fontSize: 11.5 }}>
         {value}
       </span>
     </div>

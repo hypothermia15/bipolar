@@ -15,27 +15,27 @@ export default function InfoPanel({ activeModifiers }) {
   return (
     <div className="description-panel" style={{
       width: "100%", padding: "14px 18px",
-      background: "rgba(255,255,255,0.025)", borderRadius: 10,
-      border: "1px solid rgba(255,255,255,0.06)",
+      background: "var(--bp-surface)", borderRadius: 10,
+      border: "1px solid var(--bp-border)",
       maxHeight: 600, overflowY: "auto",
     }}>
       {activeDescs.length === 0 ? (
         <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-          <p style={{ color: "rgba(220,232,255,0.72)", fontSize: 13, margin: 0, fontWeight: 600 }}>
+          <p style={{ color: "var(--bp-muted)", fontSize: 13, margin: 0, fontWeight: 600 }}>
             {t("ui.noActive")}
           </p>
           <div style={{
-            padding: 13, borderRadius: 8, background: "rgba(255,255,255,0.03)",
-            border: "1px solid rgba(255,255,255,0.08)"
+            padding: 13, borderRadius: 8, background: "var(--bp-surface-2)",
+            border: "1px solid var(--bp-border)"
           }}>
-            <p style={{ color: "rgba(228,238,255,0.86)", fontSize: 13, margin: "0 0 12px 0", lineHeight: 1.6 }}>
+            <p style={{ color: "var(--bp-ink)", fontSize: 13, margin: "0 0 12px 0", lineHeight: 1.62 }}>
               {t("ui.instructions")}
             </p>
-            <hr style={{ border: "none", borderTop: "1px solid rgba(255,255,255,0.08)", margin: "12px 0" }} />
-            <p style={{ color: "#eaf2ff", fontSize: 13, margin: "0 0 6px 0", fontWeight: 700 }}>
+            <hr style={{ border: "none", borderTop: "1px solid var(--bp-border)", margin: "12px 0" }} />
+            <p style={{ color: "var(--bp-ink-strong)", fontSize: 13, margin: "0 0 6px 0", fontWeight: 700 }}>
               {t("ui.attractorTheory.title")}
             </p>
-            <p style={{ color: "rgba(218,230,252,0.8)", fontSize: 12.5, margin: 0, lineHeight: 1.65 }}>
+            <p style={{ color: "var(--bp-muted)", fontSize: 12.5, margin: 0, lineHeight: 1.65 }}>
               {t("ui.attractorTheory.description")}
             </p>
             <a
@@ -43,8 +43,8 @@ export default function InfoPanel({ activeModifiers }) {
               target="_blank"
               rel="noopener noreferrer"
               style={{
-                display: "inline-block", marginTop: 12, color: "#93c5fd", fontSize: 12,
-                textDecoration: "none", borderBottom: "1px dotted rgba(147,197,253,0.65)",
+                display: "inline-block", marginTop: 12, color: "var(--bp-link)", fontSize: 12,
+                textDecoration: "none", borderBottom: "1px dotted currentColor",
                 transition: "opacity 0.2s"
               }}
               onMouseOver={e => e.currentTarget.style.opacity = 0.85}
@@ -73,12 +73,12 @@ export default function InfoPanel({ activeModifiers }) {
               <div key={key} style={{ borderLeft: `2.5px solid ${d.color}88`, paddingLeft: 12, display: "flex", flexDirection: "column", gap: 6 }}>
                 <div style={{ display: "flex", alignItems: "baseline", gap: 8, flexWrap: "wrap" }}>
                   <span style={{ color: d.color, fontWeight: 700, fontSize: 14.5 }}>{d.icon} {t(`modifiers.${key}.label`)}</span>
-                  <span style={{ color: "rgba(206,222,248,0.72)", fontSize: 11.5, fontFamily: "'Space Mono', monospace" }}>{pct}%{phaseLabel}</span>
+                  <span style={{ color: "var(--bp-muted)", fontSize: 11.5, fontFamily: "'Space Mono', monospace" }}>{pct}%{phaseLabel}</span>
                 </div>
-                <p style={{ color: "rgba(232,240,255,0.9)", fontSize: 13.2, margin: 0, lineHeight: 1.6 }}>{t(`modifiers.${key}.desc`)}</p>
+                <p style={{ color: "var(--bp-ink-strong)", fontSize: 13.2, margin: 0, lineHeight: 1.62 }}>{t(`modifiers.${key}.desc`)}</p>
 
                 {detail && (
-                  <p style={{ color: "rgba(216,228,250,0.8)", fontSize: 12.5, margin: 0, lineHeight: 1.65 }}>
+                  <p style={{ color: "var(--bp-ink)", fontSize: 12.5, margin: 0, lineHeight: 1.65 }}>
                     {detail}
                   </p>
                 )}
@@ -87,7 +87,7 @@ export default function InfoPanel({ activeModifiers }) {
                   <div key={si} style={{ marginTop: 4 }}>
                     <p style={{ color: d.color, opacity: 0.92, fontSize: 11, margin: "0 0 4px 0", fontWeight: 700, textTransform: "uppercase", letterSpacing: 0.8 }}>{sec.heading}</p>
                     {sec.items.map((item, ii) => (
-                      <p key={ii} style={{ color: "rgba(220,232,252,0.82)", fontSize: 12.4, margin: "3px 0", lineHeight: 1.6, paddingLeft: 10 }}>
+                      <p key={ii} style={{ color: "var(--bp-ink)", fontSize: 12.4, margin: "3px 0", lineHeight: 1.6, paddingLeft: 10 }}>
                         <span style={{ color: d.color, opacity: 0.78, marginRight: 5 }}>&#8227;</span>{item}
                       </p>
                     ))}
@@ -109,7 +109,7 @@ export default function InfoPanel({ activeModifiers }) {
                 )}
 
                 {Array.isArray(warnings) && warnings.length > 0 && (
-                  <div style={{ marginTop: 6, borderRadius: 6, background: "rgba(255,180,50,0.08)", border: "1px solid rgba(255,180,50,0.26)", overflow: "hidden" }}>
+                  <div style={{ marginTop: 6, borderRadius: 6, background: "var(--bp-warn-bg)", border: "1px solid var(--bp-warn-border)", overflow: "hidden" }}>
                     <button
                       type="button"
                       aria-expanded={Boolean(openWarnings[key])}
@@ -120,17 +120,17 @@ export default function InfoPanel({ activeModifiers }) {
                         cursor: "pointer", textAlign: "left",
                       }}
                     >
-                      <span style={{ color: "#fcd34d", fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 0.8 }}>
+                      <span style={{ color: "var(--bp-warn-title)", fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 0.8 }}>
                         ⚠ {t("ui.warnings")}
                       </span>
-                      <span style={{ color: "#fcd34d", fontSize: 11, marginLeft: 6 }}>
+                      <span style={{ color: "var(--bp-warn-title)", fontSize: 11, marginLeft: 6 }}>
                         {openWarnings[key] ? "▲" : "▼"}
                       </span>
                     </button>
                     {openWarnings[key] && (
                       <div style={{ padding: "0 10px 9px 10px" }}>
                         {warnings.map((w, i) => (
-                          <p key={i} style={{ color: "rgba(254,232,176,0.9)", fontSize: 12.2, margin: "4px 0", lineHeight: 1.58, paddingLeft: 10 }}>
+                          <p key={i} style={{ color: "var(--bp-warn-ink)", fontSize: 12.2, margin: "4px 0", lineHeight: 1.58, paddingLeft: 10 }}>
                             <span style={{ marginRight: 5, opacity: 0.8 }}>–</span>{w}
                           </p>
                         ))}
@@ -165,7 +165,7 @@ export default function InfoPanel({ activeModifiers }) {
                         {d.refs.map((ref, i) => (
                           <a key={i} href={ref.url} target="_blank" rel="noopener noreferrer"
                             style={{
-                              color: "#cfe4ff", fontSize: 12,
+                              color: "var(--bp-link)", fontSize: 12,
                               textDecoration: "none", borderBottom: `1px dotted ${d.color}88`,
                               transition: "opacity 0.2s", lineHeight: 1.5
                             }}

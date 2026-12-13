@@ -30,6 +30,14 @@ export default function App() {
   const [largeFont, setLargeFont] = React.useState(() => {
     try { return localStorage.getItem("bipolar:fs") === "lg"; } catch (e) { return false; }
   });
+  const [theme, setTheme] = React.useState(() => {
+    try {
+      const saved = localStorage.getItem("bipolar:theme");
+      return saved === "sepia" || saved === "light" || saved === "dark" ? saved : "dark";
+    } catch (e) {
+      return "dark";
+    }
+  });
 
   const handleToggleModifier = React.useCallback((key) => {
     setActivePreset(null);
@@ -57,6 +65,11 @@ export default function App() {
     try { localStorage.setItem("bipolar:fs", largeFont ? "lg" : "md"); } catch (e) {}
   }, [largeFont]);
 
+  React.useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    try { localStorage.setItem("bipolar:theme", theme); } catch (e) {}
+  }, [theme]);
+
   const switchLanguage = (lang) => {
     i18n.changeLanguage(lang);
     rememberLang(lang);
@@ -64,9 +77,9 @@ export default function App() {
 
   return (
     <div className="app-container" style={{
-      background: "#0a0b18", minHeight: "100vh", display: "flex",
-      fontFamily: "'DM Sans', system-ui, -apple-system, sans-serif", color: "#ccd6f0",
-      overflowX: "hidden", width: "100vw", position: "relative"
+      background: "var(--bp-bg)", minHeight: "100vh", display: "flex",
+      fontFamily: "'DM Sans', system-ui, -apple-system, sans-serif", color: "var(--bp-ink)",
+      overflowX: "hidden", width: "100%", position: "relative"
     }}>
       <aside className="sidebar">
         <div className="sidebar-wordmark">Bipolar</div>
@@ -111,6 +124,23 @@ export default function App() {
             <a href="https://github.com/hypothermia15#rehberler" className="rehberler-link" title={t("ui.guidesTitle", { defaultValue: "Back to all guides" })}>
               {t("ui.guidesLink", { defaultValue: "← Rehberler" })}
             </a>
+            <div className="theme-picker" role="group" aria-label={t("ui.themeAria", { defaultValue: "Okuma teması" })}>
+              {[
+                { id: "dark", label: "Koyu" },
+                { id: "sepia", label: "Sepya" },
+                { id: "light", label: "Açık" },
+              ].map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  className={`theme-item ${theme === opt.id ? "active" : ""}`}
+                  aria-pressed={theme === opt.id}
+                  onClick={() => setTheme(opt.id)}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
             <button
               type="button"
               className={`fs-btn ${largeFont ? "active" : ""}`}
