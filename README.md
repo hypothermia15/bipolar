@@ -1,5 +1,5 @@
 > [!TIP]
-> **Sitede:** [miracbarisusta.com/bipolar-manzarasi](https://miracbarisusta.com/bipolar-manzarasi/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/bipolar/) · **Tüm 29 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/bipolar-manzarasi](https://miracbarisusta.com/bipolar-manzarasi/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/bipolar/) · **Tüm 30 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Bipolar Duygudurum Manzarası
 
