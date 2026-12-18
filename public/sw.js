@@ -1,4 +1,4 @@
-const CACHE = 'bipolar-manzarasi-v3';
+const CACHE = 'bipolar-manzarasi-v4';
 const CORE = [
   './',
   './index.html',
