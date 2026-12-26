@@ -10,6 +10,7 @@ Michał Ciesielski'nin **Bipolar Attractors** çalışmasının Türkçe uyarlam
 - **Yayın:** https://miracbarisusta.com/bipolar-manzarasi/ (GitHub Pages'te en güncel sürüm: https://hypothermia15.github.io/bipolar/)
 - **Özgün çalışma:** https://github.com/ciessielski/bipolar (MIT) · canlı sürüm: https://bipolar.kisielos.com
 - **Uyarlayan:** Doç. Dr. Miraç Barış Usta (2026). Yapılan değişiklikler: [UYARLAMA.md](UYARLAMA.md)
+- **Lisans:** Üst projenin lisansı (MIT) [LICENSE](LICENSE) dosyasında aynen durur; Türkçe uyarlama içeriğinin telif bildirimi [NOTICE.md](NOTICE.md) dosyasındadır.
 
 > **Uyarı:** Eğitim amaçlı bir görselleştirmedir, tıbbi bir araç değildir. Parametreler basitleştirilmiş yaklaşık değerlerdir ve klinik yönlendirme niteliği taşımaz. Tedavi kararları bu simülasyona dayandırılamaz.
 
